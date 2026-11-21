@@ -1,0 +1,14 @@
+Setting,Peak_Hz,Heart_rate_BPM
+No processing (mean removed),1.1978,71.87
+"baseline 1.0 s, smooth 0.1 s",1.1978,71.87
+"baseline 1.0 s, smooth 0.15 s",1.1978,71.87
+"baseline 1.0 s, smooth 0.3 s",1.1978,71.87
+"baseline 1.5 s, smooth 0.1 s",1.1978,71.87
+"baseline 1.5 s, smooth 0.15 s",1.1978,71.87
+"baseline 1.5 s, smooth 0.3 s",1.1978,71.87
+"baseline 2.0 s, smooth 0.1 s",1.1978,71.87
+"baseline 2.0 s, smooth 0.15 s",1.1978,71.87
+"baseline 2.0 s, smooth 0.3 s",1.1978,71.87
+"baseline 3.0 s, smooth 0.1 s",1.1978,71.87
+"baseline 3.0 s, smooth 0.15 s",1.1978,71.87
+"baseline 3.0 s, smooth 0.3 s",1.1978,71.87
