@@ -3,3 +3,4 @@
 ~$*.doc
 .ipynb_checkpoints/
 __pycache__/
+data/video_of_finger.MOV
