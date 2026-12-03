@@ -3,7 +3,7 @@
 Heart-rate estimation from a fingertip optical sensor (CSV) and a smartphone video, using Python and the FFT.
 
 ## Structure
-- `notebooks/heart_rate_analysis.ipynb` – all code (Part A: optical sensor, Part B: video, Validation)
+- `heart_rate_analysis.ipynb` – all code (Part A: optical sensor, Part B: video, Validation)
 - `data/` – input data (`heart_beat_signal.csv`; the video is not tracked because of its size)
 - `figures/` – figures used in the report
 - `outputs/` – processed signals and results (CSV)
